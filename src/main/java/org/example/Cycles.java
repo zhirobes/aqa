@@ -1,7 +1,6 @@
 package org.example;
 
 import java.util.ArrayList;
-import java.util.Random;
 
 public class Cycles {
     public static void runCycles() {
